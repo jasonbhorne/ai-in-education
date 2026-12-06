@@ -29,7 +29,7 @@ Real examples of AI applied to district operations:
 
 ### Research
 
-- [AI in Schools: An Annotated Bibliography](https://jasonbhorne.github.io/ai-in-education/bibliography/) - 150 sources on AI in K-12 schools, each checked against the publisher or official record, in APA 7th edition, with a short annotation. Searchable by keyword and topic. Also available as [markdown](bibliography/README.md) and [JSON](bibliography/bibliography.json)
+- [AI in Schools: An Annotated Bibliography](https://jasonbhorne.github.io/ai-in-education/bibliography/) - 478 sources on AI in education, mostly K-12, drawn from graduate course papers and three ETSU Educational Leadership dissertations (which are listed too). Each is checked against the publisher or official record, in APA 7th edition, with a short annotation. Searchable by keyword and topic. Also available as [markdown](bibliography/README.md) and [JSON](bibliography/bibliography.json)
 
 ## Context
 
