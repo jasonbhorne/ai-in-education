@@ -27,6 +27,10 @@ Real examples of AI applied to district operations:
 - [Staff Training Framework](implementation/training-framework.md) - Progressive training model from AI-curious to AI-integrated, with session outlines and hands-on activities
 - [Measuring Impact](implementation/measuring-impact.md) - How to track time savings, quality improvements, and adoption rates
 
+### Research
+
+- [AI in Schools: An Annotated Bibliography](https://jasonbhorne.github.io/ai-in-education/bibliography/) - 150 sources on AI in K-12 schools, each checked against the publisher or official record, in APA 7th edition, with a short annotation. Searchable by keyword and topic. Also available as [markdown](bibliography/README.md) and [JSON](bibliography/bibliography.json)
+
 ## Context
 
 These materials were developed for a small urban school district in Tennessee (approximately 2,500 students, 7 schools). The frameworks scale up or down, but the examples reflect the reality of a district where central office staff wear multiple hats and efficiency gains from AI have outsized impact.
