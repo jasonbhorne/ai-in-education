@@ -1,33 +1,33 @@
 # AI in Schools: An Annotated Bibliography
 
-478 sources on artificial intelligence (AI) in education, mostly K-12, with a short annotation for each. Searchable version: [https://jasonbhorne.github.io/ai-in-education/bibliography/](https://jasonbhorne.github.io/ai-in-education/bibliography/)
+491 sources on artificial intelligence (AI) in education, mostly K-12, with a short annotation for each. Searchable version: [https://jasonbhorne.github.io/ai-in-education/bibliography/](https://jasonbhorne.github.io/ai-in-education/bibliography/)
 
 ## About this list
 
 The sources come from two places at East Tennessee State University (ETSU): the reference lists of graduate papers on AI in schools, written in ELPA 5400-6400 (Developing Learners through Instructional Leadership) in spring and fall 2026, and the reference lists of three Educational Leadership dissertations on AI, Robinson (2024), Davis (2026), and Saunders (2026). The three dissertations are listed too. A source cited in more than one place appears once, with a note saying where it was cited. Each reference was checked against the publisher, journal, or official record and set in APA 7th edition. Sources that could not be found in any record are not included.
 
-- Verified (199): the reference matched the record as first cited.
-- Corrected (241): one or more details, such as an author, year, title, or DOI, were fixed to match the record.
+- Verified (207): the reference matched the record as first cited.
+- Corrected (246): one or more details, such as an author, year, title, or DOI, were fixed to match the record.
 - Details being confirmed (38): the source exists, but part of the reference is still being checked.
 
-Peer-reviewed articles, peer-reviewed conference papers, books, and dissertations are scholarly sources (363 of 478). Reports, government documents, professional guidance, news, and web pages (115 of 478) are useful for context and policy, but a central claim should rest on a scholarly source. Read a source before you cite it. The annotations say what a source covers and when it is useful; they do not replace reading it.
+Peer-reviewed articles, peer-reviewed conference papers, books, and dissertations are scholarly sources (371 of 491). Reports, government documents, professional guidance, news, and web pages (120 of 491) are useful for context and policy, but a central claim should rest on a scholarly source. Read a source before you cite it. The annotations say what a source covers and when it is useful; they do not replace reading it.
 
 Updated December 2026. Also available as [bibliography.json](bibliography.json).
 
 ## Contents
 
 - [ETSU dissertations on AI in education](#etsu-dissertations-on-ai-in-education-3) (3)
-- [Defining AI and how it works](#defining-ai-and-how-it-works-38) (38)
-- [AI in K-12 teaching and learning](#ai-in-k-12-teaching-and-learning-58) (58)
+- [Defining AI and how it works](#defining-ai-and-how-it-works-39) (39)
+- [AI in K-12 teaching and learning](#ai-in-k-12-teaching-and-learning-60) (60)
 - [AI in higher education and community colleges](#ai-in-higher-education-and-community-colleges-40) (40)
 - [Students with disabilities, accessibility, and inclusion](#students-with-disabilities-accessibility-and-inclusion-28) (28)
 - [Teacher and faculty perceptions and adoption](#teacher-and-faculty-perceptions-and-adoption-37) (37)
 - [Teacher workload and instructional practice](#teacher-workload-and-instructional-practice-18) (18)
-- [Assessment, academic integrity, and over-reliance](#assessment-academic-integrity-and-over-reliance-45) (45)
-- [Ethics, bias, equity, and the digital divide](#ethics-bias-equity-and-the-digital-divide-57) (57)
-- [Student data privacy and FERPA](#student-data-privacy-and-ferpa-20) (20)
-- [Leadership and professional learning](#leadership-and-professional-learning-46) (46)
-- [Policy and guidance (federal, state, district, international)](#policy-and-guidance-federal-state-district-international-38) (38)
+- [Assessment, academic integrity, and over-reliance](#assessment-academic-integrity-and-over-reliance-46) (46)
+- [Ethics, bias, equity, and the digital divide](#ethics-bias-equity-and-the-digital-divide-58) (58)
+- [Student data privacy and FERPA](#student-data-privacy-and-ferpa-21) (21)
+- [Leadership and professional learning](#leadership-and-professional-learning-50) (50)
+- [Policy and guidance (federal, state, district, international)](#policy-and-guidance-federal-state-district-international-41) (41)
 - [Online, rural, and distance learning](#online-rural-and-distance-learning-27) (27)
 - [Research methods and theoretical frameworks](#research-methods-and-theoretical-frameworks-23) (23)
 
@@ -46,7 +46,7 @@ Saunders, M. A. (2026). *Artificial intelligence adoption among community colleg
 > Dissertation. Verified. Cited in: ETSU Digital Commons. A quantitative comparison of AI adoption, use, and perceived importance among faculty at two rural and two urban community colleges. Higher education setting, not K-12. Committee: Ginger Christian (chair), Virginia Foley, Don Good, Jason Horne.
 
 
-## Defining AI and how it works (38)
+## Defining AI and how it works (39)
 
 Amershi, S., Weld, D., Vorvoreanu, M., Fourney, A., Nushi, B., Collisson, P., Suh, J., Iqbal, S., Bennett, P. N., Inkpen, K., Teevan, J., Kikin-Gil, R., & Horvitz, E. (2019). Guidelines for human-AI interaction. In *Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems* (pp. 1–13). ACM. https://doi.org/10.1145/3290605.3300233
 
@@ -111,6 +111,10 @@ Kam, B. (2024, November 1). An important consideration regarding AI and educatio
 Kasneci, E., Sessler, K., Küchemann, S., Bannert, M., Dementieva, D., Fischer, F., Gasser, U., Groh, G., Günnemann, S., Hüllermeier, E., Krusche, S., Kutyniok, G., Michaeli, T., Nerdel, C., Pfeffer, J., Poquet, O., Sailer, M., Schmidt, A., Seidel, T., . . . Kasneci, G. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, Article 102274. https://doi.org/10.1016/j.lindif.2023.102274
 
 > Peer-reviewed article. Corrected. Cited in: Course papers, Saunders (2026). A 2023 article on the opportunities and challenges of large language models for education, written by a large group of researchers.Use it as a broad introduction to LLMs in education, then check claims about learning effects against primary studies.
+
+Kwid, G., Sarty, N., & Yang, D. (2024). A review of AI tools: Definitions, functions, and applications for K-12 education. *AI, Computer Science and Robotics Technology, 3*. https://doi.org/10.5772/acrt.20240048
+
+> Peer-reviewed article. Corrected. Cited in: Course papers. A review written as a practical reference for K-12 teachers. It defines types of AI, surveys popular tools, and sorts them into instructional, administrative, and analytical uses, with notes on data privacy and algorithmic bias. Use it when a paper needs a simple way to classify AI tools by what they do in a school.
 
 Laupichler, M. C., Aster, A., Schirch, J., & Raupach, T. (2022). Artificial intelligence literacy in higher and adult education: A scoping literature review. *Computers and Education: Artificial Intelligence, 3*, Article 100101. https://doi.org/10.1016/j.caeai.2022.100101
 
@@ -201,7 +205,7 @@ Zhang, K., & Aslan, A. B. (2021). AI technologies for education: Recent research
 > Peer-reviewed article. Verified. Cited in: Robinson (2024). A review of 40 empirical studies on AI in education published from 1993 to 2020, drawn from Web of Science and AI-focused education journals. It summarizes the main AI technologies, their uses, and gaps for future research. A doctoral student could use it as an overview of the empirical base on AI in education.
 
 
-## AI in K-12 teaching and learning (58)
+## AI in K-12 teaching and learning (60)
 
 Alenezi, A. (2023). Teacher perspectives on AI-driven gamification: Impact on student motivation, engagement, and learning outcomes. *Information Technologies and Learning Tools, 97*(5), 138-148. https://doi.org/10.33407/itlt.v97i5.5437
 
@@ -295,6 +299,10 @@ Kahn, K., & Winters, N. (2021). Constructionism and AI: A history and possible f
 
 > Peer-reviewed article. Verified. Cited in: Robinson (2024). Historical article that traces the link between constructionism, the learning theory of Seymour Papert, and AI from the early days of Logo. It also considers future directions. It is useful as a theoretical background source for learning with AI.
 
+Keene, B. (2025). *AI optimism: A guide to redefining artificial intelligence in education*. Dave Burgess Consulting.
+
+> Book. Verified. Cited in: Course papers. A practitioner book by Becky Keene, published June 2025, written for educators ranging from enthusiasts to skeptics. It puts pedagogy ahead of tools, uses the SAMR model, and includes classroom examples and step-by-step guidance. Use it for an optimistic practitioner perspective, not as research evidence.
+
 Kim, J., Lee, H., & Cho, Y. H. (2022). Learning design to support student-AI collaboration: Perspectives of leading teachers for AI in education. *Education and Information Technologies, 27*(5), 6069–6104. https://doi.org/10.1007/s10639-021-10831-6
 
 > Peer-reviewed article. Verified. Cited in: Robinson (2024). Qualitative study of leading K-12 teachers' views on how to design learning that supports collaboration between students and AI. It gives design ideas for classroom practice. It is useful as evidence on classroom use of AI by teachers experienced in it.
@@ -338,6 +346,10 @@ Lin, X., & Tan, H. (2025). A systematic review of generative AI in K-12: Mapping
 Liu, X., Guo, B., He, W., & Hu, X. (2025). Effects of generative artificial intelligence on K-12 and higher education students' learning outcomes: A meta-analysis. *Journal of Educational Computing Research, 63*(5), 1249-1291. https://doi.org/10.1177/07356331251329185
 
 > Peer-reviewed article. Verified. Cited in: Course papers. A meta-analysis of 49 studies that found large average positive effects of generative AI on student achievement and motivation, with effects that varied by setting and design. Use it for the evidence that generative AI can raise learning outcomes, and pair it with studies showing harm without guardrails so the claim stays balanced.
+
+Microsoft. (n.d.). *Study and Learn agent FAQ*. Microsoft Support. Retrieved December 7, 2026, from https://support.microsoft.com/en-us/education/copilot/study-learn-faq
+
+> Company web page. Verified. Cited in: Course papers. Microsoft's FAQ for Study and Learn, a tutoring mode in Microsoft 365 Copilot. The page says it leads with questions, breaks topics into steps, offers hints before answers, and creates practice activities, and that it acts only when a student asks. Use it as an example of a vendor designing AI around tutoring rather than answer-giving; it is a company page, not evidence of effect.
 
 Ng, C. H., & Adnan, M. (2018). Integrating STEM education through project-based inquiry learning (PIL) in topic space among year one pupils. *IOP Conference Series: Materials Science and Engineering, 296*, Article 012020. https://doi.org/10.1088/1757-899X/296/1/012020
 
@@ -940,7 +952,7 @@ Weegar, R., & Idestam-Almquist, P. (2024). Reducing workload in short answer gra
 > Peer-reviewed article. Verified. Cited in: Course papers. A study testing machine learning to reduce the time spent grading short answers on an exam taken by over 400 students in an introductory computer science course. The authors measure the total grading workload, including human review, not just accuracy. Use it for grading workload arguments, noting that it covers one university course.
 
 
-## Assessment, academic integrity, and over-reliance (45)
+## Assessment, academic integrity, and over-reliance (46)
 
 Abubakar, S., Jeilani, A., & Yusuf, M. (2025). The role of over-reliance on AI in the negative consequences of student learning: The moderating effects of ethical concerns and institutional policies. *Cogent Education, 12*(1), Article 2591503. https://doi.org/10.1080/2331186X.2025.2591503
 
@@ -973,6 +985,10 @@ Bieńkowska, I., Przybysz-Zaremba, M., Konieczny, J., Góźdź, J., Kitlińska-K
 Borghosh, R. M. (2024). Predictive analytics techniques in education by artificial intelligence tools for enhancing academic assessment: Systematic review. *International Journal of e-Learning, 13*(2), 91–115. https://doi.org/10.21608/ijel.2024.401345
 
 > Peer-reviewed article. Corrected. Cited in: Course papers. This PRISMA systematic review covers 2020 to 2024 research on AI predictive analytics in education, including identifying at-risk students and automated correction and adaptive feedback. It also covers the risks of algorithmic bias, privacy, and unclear accountability. Use it when a paper discusses early-warning data systems or AI-supported grading.
+
+Borna, M.-R., Saadat, H., Hojjati, A. T., & Akbari, E. (2024). Analyzing click data with AI: Implications for student performance prediction and learning assessment. *Frontiers in Education, 9*, Article 1421479. https://doi.org/10.3389/feduc.2024.1421479
+
+> Peer-reviewed article. Corrected. Cited in: Course papers. A study that trained machine learning models, including Random Forest and neural networks, on click data from more than 32,000 Open University students to predict who would withdraw and who would earn distinction. The models flagged at-risk students with about 78 percent accuracy but struggled to identify high achievers. Use it as an example of predictive early-warning analytics; note it is a UK online university sample, not K-12.
 
 Cryer, D. A. (2025). AI responsibilization: Shifting the burden of academic integrity. *Journal of the National Collegiate Honors Council, 26*(1), 15-22. https://digitalcommons.unl.edu/nchcjournal/820
 
@@ -1123,7 +1139,7 @@ Yusuf, A., Pervin, N., & Román-González, M. (2024). Generative AI and the futu
 > Peer-reviewed article. Corrected. Cited in: Saunders (2026). This study gathers views from higher education stakeholders in many countries on whether generative AI threatens academic integrity or can reform teaching. It is useful for the academic integrity debate.
 
 
-## Ethics, bias, equity, and the digital divide (57)
+## Ethics, bias, equity, and the digital divide (58)
 
 Adams, C., Pente, P., Lemermeyer, G., & Rockwell, G. (2023a). Ethical principles for artificial intelligence in K-12 education. *Computers and Education: Artificial Intelligence, 4*, Article 100131. https://doi.org/10.1016/j.caeai.2023.100131
 
@@ -1172,6 +1188,10 @@ Chapman University. (n.d.). *Bias in AI*. https://www.chapman.edu/ai/bias-in-ai.
 Crawford, J., Allen, K.-A., Pani, B., & Cowling, M. (2024). When artificial intelligence substitutes humans in higher education: The cost of loneliness, student success, and retention. *Studies in Higher Education, 49*(5), 883-897. https://doi.org/10.1080/03075079.2024.2326956
 
 > Peer-reviewed article. Corrected. Cited in: Saunders (2026). This study of 387 university students uses structural equation modelling to examine their relationship with AI chatbots such as ChatGPT. It finds that while chatbots may be associated with performance, once social support, wellbeing, loneliness, and belonging are counted, the net effect on achievement is negative. A doctoral student could use it to discuss the social costs of AI substituting for human support.
+
+Damarin, S. K. (2000). The "digital divide" versus digital differences: Principles for equitable use of technology in education. *Educational Technology, 40*(4), 17–22. https://www.jstor.org/stable/44428620
+
+> Peer-reviewed article. Corrected. Cited in: Course papers. A 2000 article arguing that equity in educational technology is about more than who has access; it is also about how different groups of students get to use technology. Use it for the historical roots of the digital divide argument and pair it with current research for claims about AI.
 
 Didier, E. (2024). The question isn’t asset or threat; it’s oversight. *Issues in Science and Technology, 40*(2), 84–85. https://doi.org/10.58875/xhgv3050
 
@@ -1354,7 +1374,7 @@ Wiese, L. J., Patil, I., Schiff, D. S., & Magana, A. J. (2025). AI ethics educat
 > Peer-reviewed article. Corrected. Cited in: Saunders (2026). This systematic literature review looks at how AI ethics is taught, what is taught, and how learning is assessed in the early research on AI ethics education. It is useful for curriculum design on ethics.
 
 
-## Student data privacy and FERPA (20)
+## Student data privacy and FERPA (21)
 
 Alamleh, H. (2020). Private and secure students’ data sharing in educational systems. In *2020 Sixth International Conference on e-Learning (econf)* (pp. 158–161). IEEE. https://doi.org/10.1109/econf51404.2020.9385450
 
@@ -1383,6 +1403,10 @@ Gieselmann, M., & Sassenberg, K. (2023). The more competent, the better? The eff
 Horowitz, B. T. (2025, May 30). How to secure AI tools in your K–12 digital environment. *EdTech Magazine*. https://edtechmagazine.com/k12/article/2025/05/how-secure-ai-tools-in-k12-environment-perfcon
 
 > News or magazine article. Corrected. Cited in: Course papers. This EdTech Magazine article explains how schools can secure AI tools. It stresses data privacy agreements, protecting personally identifiable student information, and the point that most districts lack a security officer or AI expert. Use it to support advice that leaders vet vendors and sign data agreements before rollout.
+
+Huang, L. (2023). Ethics of artificial intelligence in education: Student privacy and data protection. *Science Insights Education Frontiers, 16*(2), 2577–2587. https://doi.org/10.15354/sief.23.re202
+
+> Peer-reviewed article. Corrected. Cited in: Course papers. A review of the ethical risks AI poses to students' personal information, with recommendations for protecting student data. It is a general international review, not a guide to U.S. law. Use it for the student-privacy argument and cite FERPA itself or U.S. Department of Education guidance for legal requirements.
 
 Kalpos, K., Sexton, M., Vance, A., & Waughn, C. (2024). *Fixing FERPA: Enhancing EdTech accountability*. Public Interest Privacy Center. https://publicinterestprivacy.org/edtech-data-sharing/
 
@@ -1437,11 +1461,15 @@ Zeide, E. (2017). The structural consequences of big data-driven education. *Big
 > Peer-reviewed article. Corrected. Cited in: Robinson (2024). This article argues that big data-driven education changes the structure of schooling, shifting who holds knowledge and power over educational decisions among schools, vendors, and families. It is a legal and policy analysis rather than an empirical study. A doctoral student could cite it when discussing student data, algorithmic decision-making, and accountability.
 
 
-## Leadership and professional learning (46)
+## Leadership and professional learning (50)
 
 Bass, B. (2021). The effect of technology funding on school-level student proficiency. *Economics of Education Review, 84*, Article 102151. https://doi.org/10.1016/j.econedurev.2021.102151
 
 > Peer-reviewed article. Verified. Cited in: Robinson (2024). Journal article in Economics of Education Review on the effect of technology funding on school-level student proficiency, which is its stated topic. Read the abstract before relying on it.
+
+Bellibaş, M. Ş., & Karaferye, F. (2026). Artificial intelligence (AI) in educational leadership: A systematic review of ethical issues, implementation challenges, and practical use. *Improving Schools, 28*(3), 682–710. https://doi.org/10.1177/13654802261469999
+
+> Peer-reviewed article. Verified. Cited in: Course papers. A systematic review of 26 studies on AI in K-12 school leadership, covering ethics, barriers to adoption, perceived benefits, and how leaders actually use AI. Leaders see gains in decision-making and in time-consuming administrative work, but adoption is held back by low AI literacy, thin professional development, privacy and fairness concerns, and unequal access; many leaders who use AI do so without clear guidelines. Use it as a current overview of what the research says about principals and AI.
 
 Berkovich, I. (2025). The rise of AI-assisted instructional leadership: Empirical survey of generative AI integration in school leadership and management work. *Frontiers in Education, 10*, Article 1643023. https://doi.org/10.3389/feduc.2025.1643023
 
@@ -1498,6 +1526,10 @@ Eryilmaz, N., Mah, D.-K., Bellibas, M. Sükrü, & Pietsch, M. (2025). School lea
 Fullan, M., Azorín, C., Harris, A., & Jones, M. (2023). Artificial intelligence and school leadership: Challenges, opportunities and implications. *School Leadership & Management, 44*(4), 339-346. https://doi.org/10.1080/13632434.2023.2246856
 
 > Peer-reviewed article. Corrected. Cited in: Course papers. A short journal article by four established education researchers on the challenges, opportunities, and implications of AI for school leaders. It supports the point that school leaders are still working out how to implement AI.
+
+Fullan, M. (2020). *Leading in a culture of change* (2nd ed.). Jossey-Bass.
+
+> Book. Verified. Cited in: Course papers. Michael Fullan's book on leading through change, organized around moral purpose, understanding the change process, relationship building, knowledge building, and coherence making. Use it for the leadership side of AI adoption: why leaders should understand their school's context and build shared commitment before rolling out a new practice.
 
 Fullan, M., & Quinn, J. (2015). *Coherence: The right drivers in action for schools, districts, and systems*. Corwin.
 
@@ -1571,6 +1603,10 @@ Riegel, C., Ford, A., Christian, G., Weinstein, D., & Cash, C. (2025). Exploring
 
 > Peer-reviewed article. Corrected. Cited in: Course papers, Davis (2026). This mixed-methods multi-state study surveyed K-12 teachers and administrators about their AI knowledge, use, and concerns. Both groups had general knowledge and positive views, but administrators reported more AI use than teachers, and most worried about implementation and the need for school policy. Use it to show the gap between leader and teacher perceptions.
 
+Sergiovanni, T. J. (2007). *Rethinking leadership: A collection of articles* (2nd ed.). Corwin Press.
+
+> Book. Corrected. Cited in: Course papers. A collection of Thomas Sergiovanni's articles on school leadership, including moral leadership, community, and leading by example. Use it for the leadership theory behind modeling expected practice, such as a principal using AI openly and responsibly before asking teachers to.
+
 Shen, Y., Le, H., Wang, Z., & Wang, Q. (2025). Teachers' perceptions of value-sensitive AI in education: A case study of AI tutor. *Teaching and Teacher Education, 168*, Article 105253. https://doi.org/10.1016/j.tate.2025.105253
 
 > Peer-reviewed article. Verified. Cited in: Course papers. A case study of how teachers view an AI tutor designed around human values such as fairness and transparency. Use it when discussing what teachers need to see in an AI tool before they will trust and adopt it.
@@ -1603,6 +1639,10 @@ Temper, M., Tjoa, S., & David, L. (2025). Higher Education Act for AI (HEAT-AI):
 
 > Peer-reviewed article. Corrected. Cited in: Saunders (2026). This paper proposes the HEAT-AI framework for setting clear institutional rules on AI use in teaching and learning in higher education. It is useful as a policy framework example.
 
+Tennessee Department of Education. (2022). *Administrator evaluation rubric*. TEAM-TN. https://team-tn.org/wp-content/uploads/2022/06/TEAM-Administrator-Rubric1.pdf
+
+> Government or state document. Verified. Cited in: Course papers. The TEAM administrator evaluation rubric built on the Tennessee Instructional Leadership Standards (TILS), with indicators A1 through D3 across instructional leadership, culture for teaching and learning, professional learning and growth, and resource management. Use it to tie a recommendation to a specific TILS indicator.
+
 Tuomi, I. (2018). *The impact of artificial intelligence on learning, teaching, and education: Policies for the future* (M. Cabrera, R. Vuorikari, & Y. Punie, Eds.). Publications Office of the European Union. https://doi.org/10.2760/12297
 
 > Research or policy report. Corrected. Cited in: Robinson (2024). A European Commission Joint Research Centre policy report that reviews how AI may reshape learning, teaching, and education systems and what policymakers should consider. It is a widely cited early policy overview rather than an empirical study. A doctoral student could cite it for the European policy perspective and for framing how AI changes educational goals.
@@ -1624,7 +1664,7 @@ Will, M. (2024, March 7). AI is coming to teacher prep. Here’s what that looks
 > News or magazine article. Corrected. Cited in: Robinson (2024). A news report on the Relay Graduate School of Education, an accredited nonprofit preparation program in about a dozen states, which is building AI-driven simulators so prospective teachers can practice interacting with students before entering a classroom. It quotes program leaders from the SXSW EDU conference. A doctoral student could use it as a practitioner example of AI in teacher preparation.
 
 
-## Policy and guidance (federal, state, district, international) (38)
+## Policy and guidance (federal, state, district, international) (41)
 
 Athens City Board of Education. (2024). *Use of artificial intelligence programs* (Policy No. 4.214). In *Athens City Board of Education policy manual*. https://tsba.net/athens-city-board-of-education-policy-manual/
 
@@ -1726,6 +1766,14 @@ Tenn. Code Ann. § 49-1-221 (2008).
 
 > Legal or legislative document. Details being confirmed. Cited in: Robinson (2024). A section of the Tennessee Code Annotated in Title 49 (Education) that the dissertation cites as the state policy on internet use in schools. It would be used as a Tennessee legal reference for local technology and acceptable-use policy requirements.
 
+Tenn. Code Ann. § 49-2-203(a)(16) (2025).
+
+> Government or state document. Verified. Cited in: Course papers. The Tennessee statute requiring every local board of education to adopt a policy on the use of artificial intelligence by students, teachers, and staff, added by Public Chapter 550 (2024). It also carries the state's definition of AI as a machine-based system that makes predictions, recommendations, or decisions for human-defined objectives. Quote the definition exactly and cite the subdivision.
+
+Tennessee Department of Education. (2026). *AI model policy checklist*. https://www.tn.gov/content/dam/tn/education/tdoe-communication-branding-manuals-and-materials/events/AI%20Model%20Policy%20Checklist.pdf
+
+> Government or state document. Verified. Cited in: Course papers. A September 2026 TDOE checklist of recommended topics for local boards to address in their AI policies under T.C.A. § 49-2-203. Use it to show what the state expects district policies to cover; it is a checklist, not a model policy.
+
 Tennessee Department of Education. (2025). *Computer science*. Future Ready Tennessee. https://futureready.tnedu.gov/pillar-2/computer-science
 
 > Government or state document. Verified. Cited in: Course papers. The state's Future Ready Tennessee page on computer science, part of its plan for preparing students for postsecondary and career success. Use it to tie AI literacy to Tennessee's existing computer science expectations.
@@ -1733,6 +1781,10 @@ Tennessee Department of Education. (2025). *Computer science*. Future Ready Tenn
 Tennessee Department of Education. (n.d.). *Tennessee state report card*. https://tdepublicschools.ondemand.sas.com/state
 
 > Government or state document. Details being confirmed. Cited in: Davis (2026). This is the state's online report card that publishes school and district data such as achievement and demographics. It is an interactive data site rather than a document. A doctoral student could use it as a source of official Tennessee school data.
+
+Tennessee Department of Education. (2025). *Tennessee educator survey: 2025 overview*. https://www.tn.gov/content/dam/tn/education/reports/TDOE_EducatorSurvey_2025Overview.pdf
+
+> Government or state document. Verified. Cited in: Course papers. The state's annual teacher and administrator survey, spring 2025, with an AI section. 43 percent of teachers said they had used AI in their teaching in the past year (51 percent of early-career teachers), and 6 in 10 administrators used AI in their role, most often for emails and communications. The most common teacher use was generating assignments. Use it for current Tennessee AI-use figures, quoted exactly.
 
 Tennessee General Assembly. (2024). *Public Chapter No. 550* (Senate Bill 1711, 113th General Assembly). https://publications.tnsosfiles.com/acts/113/pub/pc0550.pdf
 

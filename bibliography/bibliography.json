@@ -1,7 +1,7 @@
 {
  "title": "AI in Schools: An Annotated Bibliography",
  "updated": "December 2026",
- "count": 478,
+ "count": 491,
  "sources": [
   {
    "topic": "ETSU dissertations on AI in education",
@@ -235,6 +235,18 @@
    "cited_in": [
     "Course papers",
     "Saunders (2026)"
+   ]
+  },
+  {
+   "topic": "Defining AI and how it works",
+   "reference": "Kwid, G., Sarty, N., & Yang, D. (2024). A review of AI tools: Definitions, functions, and applications for K-12 education. *AI, Computer Science and Robotics Technology, 3*. https://doi.org/10.5772/acrt.20240048",
+   "annotation": "A review written as a practical reference for K-12 teachers. It defines types of AI, surveys popular tools, and sorts them into instructional, administrative, and analytical uses, with notes on data privacy and algorithmic bias. Use it when a paper needs a simple way to classify AI tools by what they do in a school.",
+   "type": "Peer-reviewed article",
+   "scholarly": true,
+   "status": "Corrected",
+   "link": "https://doi.org/10.5772/acrt.20240048",
+   "cited_in": [
+    "Course papers"
    ]
   },
   {
@@ -781,6 +793,18 @@
   },
   {
    "topic": "AI in K-12 teaching and learning",
+   "reference": "Keene, B. (2025). *AI optimism: A guide to redefining artificial intelligence in education*. Dave Burgess Consulting.",
+   "annotation": "A practitioner book by Becky Keene, published June 2025, written for educators ranging from enthusiasts to skeptics. It puts pedagogy ahead of tools, uses the SAMR model, and includes classroom examples and step-by-step guidance. Use it for an optimistic practitioner perspective, not as research evidence.",
+   "type": "Book",
+   "scholarly": true,
+   "status": "Verified",
+   "link": null,
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "AI in K-12 teaching and learning",
    "reference": "Kim, J., Lee, H., & Cho, Y. H. (2022). Learning design to support student-AI collaboration: Perspectives of leading teachers for AI in education. *Education and Information Technologies, 27*(5), 6069–6104. https://doi.org/10.1007/s10639-021-10831-6",
    "annotation": "Qualitative study of leading K-12 teachers' views on how to design learning that supports collaboration between students and AI. It gives design ideas for classroom practice. It is useful as evidence on classroom use of AI by teachers experienced in it.",
    "type": "Peer-reviewed article",
@@ -907,6 +931,18 @@
    "scholarly": true,
    "status": "Verified",
    "link": "https://doi.org/10.1177/07356331251329185",
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "AI in K-12 teaching and learning",
+   "reference": "Microsoft. (n.d.). *Study and Learn agent FAQ*. Microsoft Support. Retrieved December 7, 2026, from https://support.microsoft.com/en-us/education/copilot/study-learn-faq",
+   "annotation": "Microsoft's FAQ for Study and Learn, a tutoring mode in Microsoft 365 Copilot. The page says it leads with questions, breaks topics into steps, offers hints before answers, and creates practice activities, and that it acts only when a student asks. Use it as an example of a vendor designing AI around tutoring rather than answer-giving; it is a company page, not evidence of effect.",
+   "type": "Company web page",
+   "scholarly": false,
+   "status": "Verified",
+   "link": "https://support.microsoft.com/en-us/education/copilot/study-learn-faq",
    "cited_in": [
     "Course papers"
    ]
@@ -2777,6 +2813,18 @@
   },
   {
    "topic": "Assessment, academic integrity, and over-reliance",
+   "reference": "Borna, M.-R., Saadat, H., Hojjati, A. T., & Akbari, E. (2024). Analyzing click data with AI: Implications for student performance prediction and learning assessment. *Frontiers in Education, 9*, Article 1421479. https://doi.org/10.3389/feduc.2024.1421479",
+   "annotation": "A study that trained machine learning models, including Random Forest and neural networks, on click data from more than 32,000 Open University students to predict who would withdraw and who would earn distinction. The models flagged at-risk students with about 78 percent accuracy but struggled to identify high achievers. Use it as an example of predictive early-warning analytics; note it is a UK online university sample, not K-12.",
+   "type": "Peer-reviewed article",
+   "scholarly": true,
+   "status": "Corrected",
+   "link": "https://doi.org/10.3389/feduc.2024.1421479",
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "Assessment, academic integrity, and over-reliance",
    "reference": "Cryer, D. A. (2025). AI responsibilization: Shifting the burden of academic integrity. *Journal of the National Collegiate Honors Council, 26*(1), 15-22. https://digitalcommons.unl.edu/nchcjournal/820",
    "annotation": "An essay arguing that generative AI shifts the burden of academic integrity onto students, who are left to judge for themselves what counts as acceptable use while policies stay inconsistent. It is written about college honors students, so use it to frame the policy question for K-12: if schools do not set clear AI rules, students end up making those calls alone.",
    "type": "Peer-reviewed article",
@@ -3363,6 +3411,18 @@
    "link": "https://doi.org/10.1080/03075079.2024.2326956",
    "cited_in": [
     "Saunders (2026)"
+   ]
+  },
+  {
+   "topic": "Ethics, bias, equity, and the digital divide",
+   "reference": "Damarin, S. K. (2000). The \"digital divide\" versus digital differences: Principles for equitable use of technology in education. *Educational Technology, 40*(4), 17–22. https://www.jstor.org/stable/44428620",
+   "annotation": "A 2000 article arguing that equity in educational technology is about more than who has access; it is also about how different groups of students get to use technology. Use it for the historical roots of the digital divide argument and pair it with current research for claims about AI.",
+   "type": "Peer-reviewed article",
+   "scholarly": true,
+   "status": "Corrected",
+   "link": "https://www.jstor.org/stable/44428620",
+   "cited_in": [
+    "Course papers"
    ]
   },
   {
@@ -3991,6 +4051,18 @@
   },
   {
    "topic": "Student data privacy and FERPA",
+   "reference": "Huang, L. (2023). Ethics of artificial intelligence in education: Student privacy and data protection. *Science Insights Education Frontiers, 16*(2), 2577–2587. https://doi.org/10.15354/sief.23.re202",
+   "annotation": "A review of the ethical risks AI poses to students' personal information, with recommendations for protecting student data. It is a general international review, not a guide to U.S. law. Use it for the student-privacy argument and cite FERPA itself or U.S. Department of Education guidance for legal requirements.",
+   "type": "Peer-reviewed article",
+   "scholarly": true,
+   "status": "Corrected",
+   "link": "https://doi.org/10.15354/sief.23.re202",
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "Student data privacy and FERPA",
    "reference": "Kalpos, K., Sexton, M., Vance, A., & Waughn, C. (2024). *Fixing FERPA: Enhancing EdTech accountability*. Public Interest Privacy Center. https://publicinterestprivacy.org/edtech-data-sharing/",
    "annotation": "A 2024 policy report arguing that FERPA's school official exception lets schools share student data with edtech companies with too few accountability safeguards. It recommends a statutory change that adds accountability requirements for technology vendors. Use it in a student data privacy section to show why vendor contracts and oversight matter.",
    "type": "Research or policy report",
@@ -4159,6 +4231,18 @@
   },
   {
    "topic": "Leadership and professional learning",
+   "reference": "Bellibaş, M. Ş., & Karaferye, F. (2026). Artificial intelligence (AI) in educational leadership: A systematic review of ethical issues, implementation challenges, and practical use. *Improving Schools, 28*(3), 682–710. https://doi.org/10.1177/13654802261469999",
+   "annotation": "A systematic review of 26 studies on AI in K-12 school leadership, covering ethics, barriers to adoption, perceived benefits, and how leaders actually use AI. Leaders see gains in decision-making and in time-consuming administrative work, but adoption is held back by low AI literacy, thin professional development, privacy and fairness concerns, and unequal access; many leaders who use AI do so without clear guidelines. Use it as a current overview of what the research says about principals and AI.",
+   "type": "Peer-reviewed article",
+   "scholarly": true,
+   "status": "Verified",
+   "link": "https://doi.org/10.1177/13654802261469999",
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "Leadership and professional learning",
    "reference": "Berkovich, I. (2025). The rise of AI-assisted instructional leadership: Empirical survey of generative AI integration in school leadership and management work. *Frontiers in Education, 10*, Article 1643023. https://doi.org/10.3389/feduc.2025.1643023",
    "annotation": "A 2025 empirical survey by Izhak Berkovich on how school leaders use generative AI in leadership and management work, including instructional leadership. It offers evidence on leaders' own AI use rather than on student outcomes. Use it in the school leadership and TILS section of your paper.",
    "type": "Peer-reviewed article",
@@ -4322,6 +4406,18 @@
    "scholarly": true,
    "status": "Corrected",
    "link": "https://doi.org/10.1080/13632434.2023.2246856",
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "Leadership and professional learning",
+   "reference": "Fullan, M. (2020). *Leading in a culture of change* (2nd ed.). Jossey-Bass.",
+   "annotation": "Michael Fullan's book on leading through change, organized around moral purpose, understanding the change process, relationship building, knowledge building, and coherence making. Use it for the leadership side of AI adoption: why leaders should understand their school's context and build shared commitment before rolling out a new practice.",
+   "type": "Book",
+   "scholarly": true,
+   "status": "Verified",
+   "link": null,
    "cited_in": [
     "Course papers"
    ]
@@ -4545,6 +4641,18 @@
   },
   {
    "topic": "Leadership and professional learning",
+   "reference": "Sergiovanni, T. J. (2007). *Rethinking leadership: A collection of articles* (2nd ed.). Corwin Press.",
+   "annotation": "A collection of Thomas Sergiovanni's articles on school leadership, including moral leadership, community, and leading by example. Use it for the leadership theory behind modeling expected practice, such as a principal using AI openly and responsibly before asking teachers to.",
+   "type": "Book",
+   "scholarly": true,
+   "status": "Corrected",
+   "link": null,
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "Leadership and professional learning",
    "reference": "Shen, Y., Le, H., Wang, Z., & Wang, Q. (2025). Teachers' perceptions of value-sensitive AI in education: A case study of AI tutor. *Teaching and Teacher Education, 168*, Article 105253. https://doi.org/10.1016/j.tate.2025.105253",
    "annotation": "A case study of how teachers view an AI tutor designed around human values such as fairness and transparency. Use it when discussing what teachers need to see in an AI tool before they will trust and adopt it.",
    "type": "Peer-reviewed article",
@@ -4637,6 +4745,18 @@
    "link": "https://doi.org/10.3389/feduc.2025.1505370",
    "cited_in": [
     "Saunders (2026)"
+   ]
+  },
+  {
+   "topic": "Leadership and professional learning",
+   "reference": "Tennessee Department of Education. (2022). *Administrator evaluation rubric*. TEAM-TN. https://team-tn.org/wp-content/uploads/2022/06/TEAM-Administrator-Rubric1.pdf",
+   "annotation": "The TEAM administrator evaluation rubric built on the Tennessee Instructional Leadership Standards (TILS), with indicators A1 through D3 across instructional leadership, culture for teaching and learning, professional learning and growth, and resource management. Use it to tie a recommendation to a specific TILS indicator.",
+   "type": "Government or state document",
+   "scholarly": false,
+   "status": "Verified",
+   "link": "https://team-tn.org/wp-content/uploads/2022/06/TEAM-Administrator-Rubric1.pdf",
+   "cited_in": [
+    "Course papers"
    ]
   },
   {
@@ -5002,6 +5122,30 @@
   },
   {
    "topic": "Policy and guidance (federal, state, district, international)",
+   "reference": "Tenn. Code Ann. § 49-2-203(a)(16) (2025).",
+   "annotation": "The Tennessee statute requiring every local board of education to adopt a policy on the use of artificial intelligence by students, teachers, and staff, added by Public Chapter 550 (2024). It also carries the state's definition of AI as a machine-based system that makes predictions, recommendations, or decisions for human-defined objectives. Quote the definition exactly and cite the subdivision.",
+   "type": "Government or state document",
+   "scholarly": false,
+   "status": "Verified",
+   "link": null,
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "Policy and guidance (federal, state, district, international)",
+   "reference": "Tennessee Department of Education. (2026). *AI model policy checklist*. https://www.tn.gov/content/dam/tn/education/tdoe-communication-branding-manuals-and-materials/events/AI%20Model%20Policy%20Checklist.pdf",
+   "annotation": "A September 2026 TDOE checklist of recommended topics for local boards to address in their AI policies under T.C.A. § 49-2-203. Use it to show what the state expects district policies to cover; it is a checklist, not a model policy.",
+   "type": "Government or state document",
+   "scholarly": false,
+   "status": "Verified",
+   "link": "https://www.tn.gov/content/dam/tn/education/tdoe-communication-branding-manuals-and-materials/events/AI%20Model%20Policy%20Checklist.pdf",
+   "cited_in": [
+    "Course papers"
+   ]
+  },
+  {
+   "topic": "Policy and guidance (federal, state, district, international)",
    "reference": "Tennessee Department of Education. (2025). *Computer science*. Future Ready Tennessee. https://futureready.tnedu.gov/pillar-2/computer-science",
    "annotation": "The state's Future Ready Tennessee page on computer science, part of its plan for preparing students for postsecondary and career success. Use it to tie AI literacy to Tennessee's existing computer science expectations.",
    "type": "Government or state document",
@@ -5022,6 +5166,18 @@
    "link": "https://tdepublicschools.ondemand.sas.com/state",
    "cited_in": [
     "Davis (2026)"
+   ]
+  },
+  {
+   "topic": "Policy and guidance (federal, state, district, international)",
+   "reference": "Tennessee Department of Education. (2025). *Tennessee educator survey: 2025 overview*. https://www.tn.gov/content/dam/tn/education/reports/TDOE_EducatorSurvey_2025Overview.pdf",
+   "annotation": "The state's annual teacher and administrator survey, spring 2025, with an AI section. 43 percent of teachers said they had used AI in their teaching in the past year (51 percent of early-career teachers), and 6 in 10 administrators used AI in their role, most often for emails and communications. The most common teacher use was generating assignments. Use it for current Tennessee AI-use figures, quoted exactly.",
+   "type": "Government or state document",
+   "scholarly": false,
+   "status": "Verified",
+   "link": "https://www.tn.gov/content/dam/tn/education/reports/TDOE_EducatorSurvey_2025Overview.pdf",
+   "cited_in": [
+    "Course papers"
    ]
   },
   {
